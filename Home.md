@@ -1,6 +1,12 @@
 # Publications using PETPVC
 
-- Xu, Z., Gao, M., Papadakis, G. Z., Luna, B., Jain, S., Mollura, D. J., & Bagci, U. (2018). Joint Solution for PET Image Segmentation, Denoising, and Partial Volume Correction. *Medical Image Analysis*, [[DOI](https://doi.org/10.1016/j.media.2018.03.007)]
+- Sabri, O., Meyer, P. M., Gräf, S., Hesse, S., Wilke, S., Becker, G.-A., … Brust, P. (2018). *Cognitive correlates of α4β2 nicotinic acetylcholine receptors in mild Alzheimer’s dementia*. Brain, awy099. [[DOI](https://doi.org/10.1093/brain/awy099)]
+
+- Samper-González, J., Burgos, N., Bottani, S., Fontanella, S., Lu, P., Marcoux, A., … (2018). *Reproducible evaluation of classification methods in Alzheimer’s disease: framework and application to MRI and PET data*. bioRxiv, 274324. [[DOI](https://doi.org/10.1101/274324)]
+
+- Marcoux, A., Burgos, N., Bertrand, A., Routier, A., Wen, J., Samper-Gonzalez, J., … Colliot, O. (2018). *A pipeline for the analysis of 18F-FDG PET data on the cortical surface and its evaluation on ADNI*. In Annual meeting of the Organization for Human Brain Mapping - OHBM 2018. Singapore, Singapore. [[Link](https://hal.archives-ouvertes.fr/hal-01757646)]
+
+- Xu, Z., Gao, M., Papadakis, G. Z., Luna, B., Jain, S., Mollura, D. J., & Bagci, U. (2018). *Joint Solution for PET Image Segmentation, Denoising, and Partial Volume Correction*. Medical Image Analysis, [[DOI](https://doi.org/10.1016/j.media.2018.03.007)]
 
 - Phillips, J. S., Das, S. R., McMillan, C. T., Irwin, D. J., Roll, E. E., Da Re, F., … Grossman, M. (2017). *Tau PET imaging predicts cognition in atypical variants of Alzheimer’s disease.* Human Brain Mapping, 1–18. [[DOI](https://doi.org/10.1002/hbm.23874)]
 
