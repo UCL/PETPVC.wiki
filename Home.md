@@ -1,5 +1,7 @@
 # Publications using PETPVC
 
+- Guo, T., Dukart, J., Brendel, M., Rominger, A., & Grimmer, T. (2018). *Rate of β-amyloid accumulation varies with baseline amyloid burden : Implications for anti-amyloid drug trials*. Alzheimer’s & Dementia, (July), 1–10.  [[DOI](https://doi.org/10.1016/j.jalz.2018.05.013)]
+
 - Sabri, O., Meyer, P. M., Gräf, S., Hesse, S., Wilke, S., Becker, G.-A., … Brust, P. (2018). *Cognitive correlates of α4β2 nicotinic acetylcholine receptors in mild Alzheimer’s dementia*. Brain, awy099. [[DOI](https://doi.org/10.1093/brain/awy099)]
 
 - Samper-González, J., Burgos, N., Bottani, S., Fontanella, S., Lu, P., Marcoux, A., … (2018). *Reproducible evaluation of classification methods in Alzheimer’s disease: framework and application to MRI and PET data*. bioRxiv, 274324. [[DOI](https://doi.org/10.1101/274324)]
