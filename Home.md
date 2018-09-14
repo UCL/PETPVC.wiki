@@ -1,5 +1,7 @@
 # Publications using PETPVC
 
+- Samper-González, J., Burgos, N., Bottani, S., Fontanella, S., Lu, P., Marcoux, A., … Colliot, O. (2018). *Reproducible evaluation of classification methods in Alzheimer’s disease: Framework and application to MRI and PET data*. NeuroImage, 183, 504–521. [[DOI](https://doi.org/10.1016/j.neuroimage.2018.08.042)]
+
 - Guo, T., Dukart, J., Brendel, M., Rominger, A., & Grimmer, T. (2018). *Rate of β-amyloid accumulation varies with baseline amyloid burden : Implications for anti-amyloid drug trials*. Alzheimer’s & Dementia, (July), 1–10.  [[DOI](https://doi.org/10.1016/j.jalz.2018.05.013)]
 
 - Sabri, O., Meyer, P. M., Gräf, S., Hesse, S., Wilke, S., Becker, G.-A., … Brust, P. (2018). *Cognitive correlates of α4β2 nicotinic acetylcholine receptors in mild Alzheimer’s dementia*. Brain, awy099. [[DOI](https://doi.org/10.1093/brain/awy099)]
