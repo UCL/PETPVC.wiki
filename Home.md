@@ -1,5 +1,7 @@
 # Publications using PETPVC
 
+- Funck, T., Kevin, L., Toussaint, P.-J., Rick, H., Dagher, A., Evans, A. C., & Thiel, A. (2018). *APPIAN : Automated Pipeline for PET Image analysis*, Frontiers in Neuroinformatics, 12:64. [[DOI](https://doi.org/10.3389/fninf.2018.00064)]
+
 - Samper-González, J., Burgos, N., Bottani, S., Fontanella, S., Lu, P., Marcoux, A., … Colliot, O. (2018). *Reproducible evaluation of classification methods in Alzheimer’s disease: Framework and application to MRI and PET data*. NeuroImage, 183, 504–521. [[DOI](https://doi.org/10.1016/j.neuroimage.2018.08.042)]
 
 - Guo, T., Dukart, J., Brendel, M., Rominger, A., & Grimmer, T. (2018). *Rate of β-amyloid accumulation varies with baseline amyloid burden : Implications for anti-amyloid drug trials*. Alzheimer’s & Dementia, (July), 1–10.  [[DOI](https://doi.org/10.1016/j.jalz.2018.05.013)]
