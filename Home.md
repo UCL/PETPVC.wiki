@@ -1,5 +1,8 @@
 # Publications using PETPVC
 
+- Routier, A. (2018). *Imagerie cérébrale multimodale pour l’étude des aphasies primaires progressives.
+Imagerie médicale*, Sorbonne Université UPMC, Français. [[Link](https://tel.archives-ouvertes.fr/tel-01992799)]
+
 - Marcoux, A., Burgos, N., Bertrand, A., Routier, A., Wen, J., Samper-Gonzalez, J., … Colliot, O. (2018). *A pipeline for the analysis of 18F-FDG PET data on the cortical surface and its evaluation on ADNI*, Frontiers in Neuroinformatics, 12:94. [[DOI](https://doi.org/10.3389/fninf.2018.00094)]
 
 - Funck, T., Kevin, L., Toussaint, P.-J., Rick, H., Dagher, A., Evans, A. C., & Thiel, A. (2018). *APPIAN : Automated Pipeline for PET Image analysis*, Frontiers in Neuroinformatics, 12:64. [[DOI](https://doi.org/10.3389/fninf.2018.00064)]
