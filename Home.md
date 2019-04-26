@@ -1,5 +1,7 @@
 # Publications using PETPVC
 
+- Stefanovski, L., Triebkorn, P., Spiegler, A., Diaz-Cortes, M.-A., Solodkin, A., Jirsa, V., … Ritter, P. (2019). *Linking molecular pathways and large-scale computational modeling to assess candidate disease mechanisms and pharmacodynamics in Alzheimer’s disease*, BioRxiv, 600205. [[DOI](https://doi.org/10.1101/600205)]
+
 - Routier, A. (2018). *Imagerie cérébrale multimodale pour l’étude des aphasies primaires progressives.*
 Imagerie médicale, Sorbonne Université UPMC, Français. [[Link](https://tel.archives-ouvertes.fr/tel-01992799)]
 
