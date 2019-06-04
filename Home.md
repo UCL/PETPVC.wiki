@@ -2,6 +2,8 @@
 
 - Van Egroo, M., Narbutas, J., Chylinski, D., González, P. V., Ghaemmaghami, P., Muto, V., … Vandewalle, G. (2019). *Preserved wake-dependent cortical excitability dynamics predict cognitive fitness beyond age-related brain alterations*, BioRxiv, 644096. [[DOI](https://doi.org/10.1101/644096)]
 
+- Guo, T. (2019). *Spatial pattern of beta-amyloid accumulation in Alzheimer’s disease as measured with positron emission tomography*, PhD Thesis. [[Link](https://d-nb.info/1184476810/34)]
+
 - Ziontz, J., Bilgel, M., Shafer, A. T., Moghekar, A., & Elkins, W. (2019). *Tau pathology in cognitively normal older adults : Associations with brain atrophy and cognitive decline*, BioRxiv, 611186. [[DOI](https://dx.doi.org/10.1101/611186)]
 
 - Stefanovski, L., Triebkorn, P., Spiegler, A., Diaz-Cortes, M.-A., Solodkin, A., Jirsa, V., … Ritter, P. (2019). *Linking molecular pathways and large-scale computational modeling to assess candidate disease mechanisms and pharmacodynamics in Alzheimer’s disease*, BioRxiv, 600205. [[DOI](https://doi.org/10.1101/600205)]
