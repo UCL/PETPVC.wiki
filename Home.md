@@ -6,6 +6,8 @@
 
 - Ziontz, J., Bilgel, M., Shafer, A. T., Moghekar, A., & Elkins, W. (2019). *Tau pathology in cognitively normal older adults : Associations with brain atrophy and cognitive decline*, BioRxiv, 611186. [[DOI](https://dx.doi.org/10.1101/611186)]
 
+- Molinos, C., Sasser, T., Salmon, P., Gsell, W., Viertl, D., Massey, J. C., … Heidenreich, M. (2019). *Low-Dose Imaging in a New Preclinical Total-Body PET/CT Scanner*. Frontiers in Medicine, 6(May), 1–15. [[DOI](https://doi.org/10.3389/fmed.2019.00088)]
+
 - Stefanovski, L., Triebkorn, P., Spiegler, A., Diaz-Cortes, M.-A., Solodkin, A., Jirsa, V., … Ritter, P. (2019). *Linking molecular pathways and large-scale computational modeling to assess candidate disease mechanisms and pharmacodynamics in Alzheimer’s disease*, BioRxiv, 600205. [[DOI](https://doi.org/10.1101/600205)]
 
 - Routier, A. (2018). *Imagerie cérébrale multimodale pour l’étude des aphasies primaires progressives.*
